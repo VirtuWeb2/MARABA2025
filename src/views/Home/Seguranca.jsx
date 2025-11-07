@@ -11,7 +11,7 @@ const Seguranca = ({news, loadingNews, tvPosts,loadingTvPosts}) => {
   return (
     <>
       <Helmet>
-        <title>Segurança | É Notícia Capanema</title>
+        <title>Segurança | É Notícia Marabá</title>
       </Helmet>
       <Header />
       <Ad/>

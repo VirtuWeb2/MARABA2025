@@ -17,7 +17,7 @@ const Home = ({ news, loadingNews, loadingTvPosts, tvPosts }) => {
     return (
       <>
         <Helmet>
-          <title>Início | É Notícia Capanema</title>
+          <title>Início | É Notícia Marabá</title>
           <link
             rel="preload"
             href={news && news[0].cover}

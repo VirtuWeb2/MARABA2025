@@ -11,7 +11,7 @@ const Esportes = ({news, loadingNews, loadingTvPosts, tvPosts}) => {
   return (
     <>
     <Helmet>
-      <title>Esportes | É Notícia Capanema</title>
+      <title>Esportes | É Notícia Marabá</title>
     </Helmet>
       <Header />
       <Ad/>

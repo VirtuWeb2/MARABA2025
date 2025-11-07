@@ -12,7 +12,7 @@ const AnuncieAqui = ({loadingTvPosts, tvPosts}) => {
   return (
     <>
     <Helmet>
-        <title>Anuncie aqui | É Notícia Capanema</title>
+        <title>Anuncie aqui | É Notícia Marabá</title>
     </Helmet>
       <Header />
       <div

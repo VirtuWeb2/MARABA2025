@@ -19,7 +19,7 @@ const Pesquisar = ({ news, loadingNews, tvPosts, loadingTvPosts }) => {
     return (
       <>
         <Helmet>
-          <title>Pesquisar | É Notícia Capanema</title>
+          <title>Pesquisar | É Notícia Marabá</title>
         </Helmet>
         <Header />
         <div
